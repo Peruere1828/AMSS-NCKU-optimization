@@ -1,0 +1,191 @@
+///////////////////////////////////////////////////////////////
+     mp     = -1
+     mm     = -1
+     b      = 5
+  P_plusx   = -0.000845415
+  P_plusy   = 0.0953015
+  P_plusz   = 0
+  P_minusx  = 0.000845415
+  P_minusy  = -0.0953015
+  P_minusz  = 0
+  S_plusx   = 0
+  S_plusy   = -0
+  S_plusz   = 0.0950911
+  S_minusx  = 0
+  S_minusy  = -0
+  S_minusz  = -0.0915645
+     Mp     = 0.553846
+     Mm     = 0.446154
+   admtol   = 1e-08
+ Newtontol  = 5e-12
+    nA      = 50
+    nB      = 50
+   nphi     = 26
+Newtonmaxit = 50
+///////////////////////////////////////////////////////////////
+Attempting to find bare masses.
+Target ADM masses: M_p=0.553846 and M_m=0.446154
+ADM mass tolerance: 1e-08
+Bare masses: mp=-1, mm=-1
+Newton: it=0 	 |F|=8.116007e-02
+bare mass: mp=0.553846 	 mm=0.446154
+bicgstab:  itmax 100, tol 8.116007e-05
+bicgstab:     0   1.366e+00
+bicgstab:     1   3.347e-03   9.988e-01   0.000e+00   1.020e+00
+bicgstab:     2   4.610e-05   1.023e+00   1.095e-03   8.392e-01
+Newton: it=1 	 |F|=1.148681e-03 
+ADM mass error: M_p_err=1.54193, M_m_err=1.46829
+Bare masses: mp=0.52329, mm=0.406224
+Newton: it=0 	 |F|=3.875377e-02
+bare mass: mp=0.52329 	 mm=0.406224
+bicgstab:  itmax 100, tol 3.875377e-05
+bicgstab:     0   5.945e-01
+bicgstab:     1   1.535e-03   9.936e-01   0.000e+00   1.029e+00
+bicgstab:     2   8.696e-05   1.032e+00   1.033e-03   6.005e-01
+bicgstab:     3   8.689e-06   1.078e+00   5.308e-04   4.405e-01
+Newton: it=1 	 |F|=1.821870e-04 
+ADM mass error: M_p_err=0.00465726, M_m_err=0.011301
+Bare masses: mp=0.519168, mm=0.396261
+Newton: it=0 	 |F|=1.258702e-02
+bare mass: mp=0.519168 	 mm=0.396261
+bicgstab:  itmax 100, tol 1.258702e-05
+bicgstab:     0   1.849e-01
+bicgstab:     1   4.888e-04   9.923e-01   0.000e+00   1.030e+00
+bicgstab:     2   2.205e-05   1.032e+00   1.002e-03   7.094e-01
+bicgstab:     3   2.987e-06   1.146e+00   6.242e-04   4.132e-01
+Newton: it=1 	 |F|=1.744207e-05 
+ADM mass error: M_p_err=0.0007504, M_m_err=0.00338677
+Bare masses: mp=0.518538, mm=0.393286
+Newton: it=0 	 |F|=4.045363e-03
+bare mass: mp=0.518538 	 mm=0.393286
+bicgstab:  itmax 100, tol 4.045363e-06
+bicgstab:     0   5.824e-02
+bicgstab:     1   1.557e-04   9.919e-01   0.000e+00   1.030e+00
+bicgstab:     2   5.315e-06   1.033e+00   9.901e-04   7.626e-01
+bicgstab:     3   1.119e-06   1.185e+00   6.452e-04   4.060e-01
+Newton: it=1 	 |F|=1.719420e-06 
+ADM mass error: M_p_err=0.000129688, M_m_err=0.00105372
+Bare masses: mp=0.518439, mm=0.392361
+Newton: it=0 	 |F|=1.285952e-03
+bare mass: mp=0.518439 	 mm=0.392361
+bicgstab:  itmax 100, tol 1.285952e-06
+bicgstab:     0   1.841e-02
+bicgstab:     1   4.941e-05   9.917e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.708e-06   1.033e+00   9.853e-04   7.596e-01
+bicgstab:     3   3.563e-07   1.194e+00   6.517e-04   4.099e-01
+Newton: it=1 	 |F|=1.718089e-07 
+ADM mass error: M_p_err=2.45902e-05, M_m_err=0.00033159
+Bare masses: mp=0.518423, mm=0.39207
+Newton: it=0 	 |F|=4.074684e-04
+bare mass: mp=0.518423 	 mm=0.39207
+bicgstab:  itmax 100, tol 4.074684e-07
+bicgstab:     0   5.823e-03
+bicgstab:     1   1.564e-05   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   5.844e-07   1.033e+00   9.833e-04   7.480e-01
+bicgstab:     3   1.105e-07   1.191e+00   6.554e-04   4.114e-01
+Newton: it=1 	 |F|=1.907729e-08 
+ADM mass error: M_p_err=5.26226e-06, M_m_err=0.000104714
+Bare masses: mp=0.518421, mm=0.391978
+Newton: it=0 	 |F|=1.289683e-04
+bare mass: mp=0.518421 	 mm=0.391978
+bicgstab:  itmax 100, tol 1.289683e-07
+bicgstab:     0   1.842e-03
+bicgstab:     1   4.950e-06   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.834e-07   1.033e+00   9.825e-04   7.496e-01
+bicgstab:     3   3.567e-08   1.194e+00   6.554e-04   4.104e-01
+Newton: it=1 	 |F|=2.893842e-09 
+ADM mass error: M_p_err=1.27922e-06, M_m_err=3.31042e-05
+Bare masses: mp=0.51842, mm=0.391949
+Newton: it=0 	 |F|=4.080307e-05
+bare mass: mp=0.51842 	 mm=0.391949
+bicgstab:  itmax 100, tol 4.080307e-08
+bicgstab:     0   5.827e-04
+bicgstab:     1   1.566e-06   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   5.703e-08   1.033e+00   9.821e-04   7.522e-01
+bicgstab:     3   1.135e-08   1.196e+00   6.554e-04   4.103e-01
+Newton: it=1 	 |F|=9.135826e-10 
+ADM mass error: M_p_err=3.45637e-07, M_m_err=1.0469e-05
+Bare masses: mp=0.51842, mm=0.39194
+Newton: it=0 	 |F|=1.290719e-05
+bare mass: mp=0.51842 	 mm=0.39194
+bicgstab:  itmax 100, tol 1.290719e-08
+bicgstab:     0   1.843e-04
+bicgstab:     1   4.953e-07   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.818e-08   1.033e+00   9.820e-04   7.509e-01
+bicgstab:     3   3.574e-09   1.195e+00   6.555e-04   4.106e-01
+Newton: it=1 	 |F|=2.871081e-10 
+ADM mass error: M_p_err=1.00296e-07, M_m_err=3.31112e-06
+Bare masses: mp=0.51842, mm=0.391937
+Newton: it=0 	 |F|=4.082642e-06
+bare mass: mp=0.51842 	 mm=0.391937
+bicgstab:  itmax 100, tol 4.082642e-09
+bicgstab:     0   5.830e-05
+bicgstab:     1   1.567e-07   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   5.767e-09   1.033e+00   9.819e-04   7.505e-01
+bicgstab:     3   1.131e-09   1.195e+00   6.556e-04   4.106e-01
+Newton: it=1 	 |F|=9.056117e-11 
+ADM mass error: M_p_err=3.03414e-08, M_m_err=1.04727e-06
+Bare masses: mp=0.51842, mm=0.391936
+Newton: it=0 	 |F|=1.291334e-06
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 1.291334e-09
+bicgstab:     0   1.844e-05
+bicgstab:     1   4.955e-08   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.820e-09   1.033e+00   9.819e-04   7.509e-01
+bicgstab:     3   3.581e-10   1.195e+00   6.556e-04   4.105e-01
+Newton: it=1 	 |F|=2.876643e-11 
+ADM mass error: M_p_err=9.38535e-09, M_m_err=3.3124e-07
+Bare masses: mp=0.51842, mm=0.391936
+Newton: it=0 	 |F|=4.084417e-07
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 4.084417e-10
+bicgstab:     0   5.832e-06
+bicgstab:     1   1.567e-08   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   5.757e-10   1.033e+00   9.819e-04   7.508e-01
+bicgstab:     3   1.132e-10   1.195e+00   6.556e-04   4.105e-01
+Newton: it=1 	 |F|=9.106886e-12 
+ADM mass error: M_p_err=2.93616e-09, M_m_err=1.04768e-07
+Bare masses: mp=0.51842, mm=0.391936
+Newton: it=0 	 |F|=1.291871e-07
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 1.291871e-10
+bicgstab:     0   1.845e-06
+bicgstab:     1   4.957e-09   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.828e-10   1.033e+00   9.819e-04   7.502e-01
+bicgstab:     3   3.579e-11   1.195e+00   6.556e-04   4.106e-01
+Newton: it=1 	 |F|=3.325222e-12 
+ADM mass error: M_p_err=9.23733e-10, M_m_err=3.31372e-08
+Bare masses: mp=0.51842, mm=0.391936
+Newton: it=0 	 |F|=4.086081e-08
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 4.086081e-11
+bicgstab:     0   5.834e-07
+bicgstab:     1   1.568e-09   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   6.078e-11   1.033e+00   9.819e-04   7.413e-01
+bicgstab:     3   1.130e-11   1.192e+00   6.565e-04   4.109e-01
+Newton: it=1 	 |F|=1.991603e-12 
+ADM mass error: M_p_err=2.91409e-10, M_m_err=1.0481e-08
+Bare masses: mp=0.51842, mm=0.391936
+Newton: it=0 	 |F|=1.292390e-08
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 1.292390e-11
+bicgstab:     0   1.845e-07
+bicgstab:     1   4.962e-10   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   2.583e-11   1.033e+00   9.819e-04   6.688e-01
+bicgstab:     3   3.735e-12   1.167e+00   6.643e-04   4.103e-01
+Newton: it=1 	 |F|=3.705600e-12 
+ADM mass error: M_p_err=9.2056e-11, M_m_err=3.31505e-09
+Found bare masses resulted Mp = 0.553846 and Mm = 0.446154
+Newton: it=0 	 |F|=4.087699e-09
+bare mass: mp=0.51842 	 mm=0.391936
+bicgstab:  itmax 100, tol 4.087699e-12
+bicgstab:     0   5.837e-08
+bicgstab:     1   1.596e-10   9.916e-01   0.000e+00   1.030e+00
+bicgstab:     2   1.278e-11   1.033e+00   9.820e-04   4.361e-01
+bicgstab:     3   3.654e-12   7.730e-01   9.140e-04   4.361e-01
+Newton: it=1 	 |F|=3.650862e-12 
+The two puncture masses are mp = 0.51842 and mm = 0.391936
+                   resulted Mp = 0.553846 and Mm = 0.446154
+The total ADM mass is 0.989946
+===============================================================
+Initial data is successfully producede!!
